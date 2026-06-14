@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "imagen": "labiales-1.jpg",
+    "nombre": "Labial liquido marca Jouer",
+    "descripcion": "Labial liquido de larga duración con acabado mate y fórmula hidratante,y aplicador tipo brocha para una aplicación precisa.",
+    "maquillaje": "labiales",
+    "precio": 67000
+  },
+  {
+    "id": 2,
+    "imagen": "labiales-2.jpg",
+    "nombre": "Kaja beauty Air heart.",
+    "descripcion": "Labial en tono Bbygirl, formula ligera y acolchada que proporciona un acabado natural y color altamente saturado, es vegano libre de parabenos y sulfatos.",
+    "maquillaje": "labiales",
+    "precio": 49900
+  },
+  {
+    "id": 3,
+    "imagen": "labiales-3.jpg",
+    "nombre": "Chanel Rouge Allure Velvet",
+    "descripcion": "Labial en tono rojo vibrante con acabado mate aterciopelado luminoso, cobertura de larga duración y fórmula hidratante enriquecida con derivados de aceite de jojoba y manteca de karité.",
+    "maquillaje": "labiales",
+    "precio": 67300
+  },
+  {
+    "id": 4,
+    "imagen": "rostro-1.jpg",
+    "nombre": "Sheglam Sun Sculpt Liquid Contour",
+    "descripcion": "Contorno líquido diseñado para realzar los rasgos con un acabado mate, cuenta con aplicador de esponja integrado y una fórmula altamente pigmentada y fácil de difumiar, producto hipoalergénico de larga duración y resistente al agua.",
+    "maquillaje": "rostro",
+    "precio": 34400
+  },
+  {
+    "id": 5,
+    "imagen": "rostro-2.jpg",
+    "nombre": "Rubor en polvo compacto MAC Cosmetics.",
+    "descripcion": "Rubor en polvo compacto diseñado para brindar un color natural y duradero a las mejillas, fórmula sedosa de fácil aplicación uniforme y permite modular la intensidad de la cobertura según se desee.",
+    "maquillaje": "rostro",
+    "precio": 68260
+  },
+  {
+    "id": 6,
+    "imagen": "rostro-3.jpg",
+    "nombre": "True Skin Serum Foundation de ILIA",
+    "descripcion": "Base de maquillaje de fórmula ligera y conbertura media, incluye ingredientes activos para el cuidado de la piel como niacinamida y aloe vera para mejorar la textura y el tono.",
+    "maquillaje": "rostro",
+    "precio": 114490
+  },
+  {
+    "id": 7,
+    "imagen": "ojos-1.jpg",
+    "nombre": "Eyeliner effet faux cils shocking de Yves saint laurent",
+    "descripcion": "Delineador liquido con punta de fieltro diseñado para una aplicación precisa y un acabado intenso.",
+    "maquillaje": "ojos",
+    "precio": 86000
+  },
+  {
+    "id": 8,
+    "imagen": "ojos-2.jpg",
+    "nombre": "Ultimate Pen Eyeliner de Kiko Milano",
+    "descripcion": "Delineador liquido diseñado para un trazo de alta precisión",
+    "maquillaje": "ojos",
+    "precio": 65000
+  },
+  {
+    "id": 9,
+    "imagen": "ojos-3.jpg",
+    "nombre": "Dior Diorshow On Stage Liner de Dior",
+    "descripcion": "Delineador rotulador liquido de larga duración (24 horas) y formula a prueba de agua (waterproof).",
+    "maquillaje": "ojos",
+    "precio": 39000
+  },
+  {
+    "id": 10,
+    "imagen": "set-1.jpg",
+    "nombre": "Set de Brochas de maquillaje Dior Backstage",
+    "descripcion": "Este set de brochas profesional Dior Backstage incluye herramientas esenciales con mangos negros elegantes diseñados para una apliación de maquillaje precisa",
+    "maquillaje": "kits-sets",
+    "precio": 251300
+  },
+  {
+    "id": 11,
+    "imagen": "set-2.jpg",
+    "nombre": "Set de brochas de viaje de Chanel",
+    "descripcion": "Estuche de cuero con brochas para base, rubor y ojos, con un diseño compacto para viajar ",
+    "maquillaje": "kits-sets",
+    "precio": 279700
+  },
+  {
+    "id": 12,
+    "imagen": "set-3.jpg",
+    "nombre": "Les Pinceaux de Chanel",
+    "descripcion": "Set de edición limitada que incluye tres brochas esenciales y un estuche de cuero a juego",
+    "maquillaje": "kits-sets",
+    "precio": 231438
+  },
+  {
+    "id": 13,
+    "imagen": "cuidado-1.jpg",
+    "nombre": "Skin1004 Madagascar Centella Ampoule",
+    "descripcion": "Sérum facial formulado con un alto porcentaje de extracto de centella asiática para calmar la piel, reducir la inflamación, aliviar el enrojecimiento y brindar una hidratación ligera sin sensación grasa",
+    "maquillaje": "cuidado-de-la-piel",
+    "precio": 59990
+  },
+  {
+    "id": 14,
+    "imagen": "cuidado-2.jpg",
+    "nombre": "Rodillo de jade rosa y Gua sha de Cuarzo rosa",
+    "descripcion": "Su uso constante puede mejorar la ciculación sanguínea, estimular la producción de colágeno y favorecer la absorción de sérums y cremas.",
+    "maquillaje": "cuidado-de-la-piel",
+    "precio": 18118
+  },
+  {
+    "id": 15,
+    "imagen": "cuidado-3.jpg",
+    "nombre": "Garnier SkinActive Agua Micelar Todo en 1",
+    "descripcion": "Limpia, desmaquilla e hidrata la piel, su fórmula hipoalergénica es para todo tipo de pieles, no requiere enjuague.",
+    "maquillaje": "cuidado-de-la-piel",
+    "precio": 14300
+  }
+]

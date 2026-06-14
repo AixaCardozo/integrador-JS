@@ -1,0 +1,27 @@
+#footer,
+footer {
+  background: var(--secondary-light);
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  flex-direction: row-reverse;
+  align-items: center;
+  border-left: 0.2rem solid var(--primary-color);
+  border-right: 0.2rem solid var(--primary-color);
+  border-bottom: 0.2rem solid var(--primary-color);
+}
+
+.img-logo {
+  width: 8rem;
+  height: auto;
+  padding: 1rem;
+}
+
+.info-web {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  text-align: center;
+  color: var(--secondary-color);
+}

@@ -1,0 +1,107 @@
+body > header {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--primary-color);
+  padding: 0.25rem 1rem;
+  z-index: 9;
+  box-shadow: 0 0 0.25rem 0 var(--secondary-dark);
+}
+
+body > header > a > img {
+  height: 3rem;
+  aspect-ratio: 2/2;
+}
+
+#menu {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  align-items: center;
+}
+#menu a {
+  background-color: var(--secondary-dark);
+  color: var(--primary-color);
+  font-size: 1.15rem;
+  padding: 0.25rem 1rem;
+  border-radius: 1rem;
+  border: 0.1rem solid transparent;
+  transform: scale(0.9);
+  transition: all 240ms ease-in-out;
+}
+#menu a:hover {
+  transform: scale(1);
+  border-color: var(--secondary-dark);
+  color: var(--secondary-dark);
+  background-color: var(--primary-color);
+}
+#menu a:active {
+  transform: scale(1);
+  border-color: var(--secondary-dark);
+  color: var(--secondary-dark);
+  background-color: var(--primary-color);
+}
+
+body > header > form {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1rem;
+}
+
+body > header > form button {
+  height: 2rem;
+  aspect-ratio: 1/1;
+  padding: 0.5rem;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#btnMenu {
+  background-color: var(--secondary-dark);
+}
+#btnMenu svg {
+  fill: var(--primary-color);
+}
+#btnCarrito {
+  background-color: var(--secondary-dark);
+}
+
+#btnMenu {
+  display: none;
+}
+
+@media (max-width: 1280px) {
+  #btnMenu {
+    display: flex;
+  }
+  #menu {
+    position: fixed;
+    top: 5rem;
+    left: 0;
+    transform: translateX(-100%);
+    flex-direction: column;
+    min-height: calc(100dvh - 6rem);
+    background-color: var(--secondary-dark);
+    width: 50dvw;
+    transition: all 240ms ease-in-out;
+    border-radius: 0rem 15rem;
+  }
+  #menu a {
+    width: 50%;
+  }
+  #menu.active {
+    transform: translateX(0);
+  }
+  body:has(#menu.active)::before {
+    transform: translateX(0);
+    backdrop-filter: blur(0.1rem);
+  }
+}

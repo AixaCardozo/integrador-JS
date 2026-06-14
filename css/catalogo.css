@@ -1,0 +1,200 @@
+#catalogo {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: var(--primary-color);
+  border-radius: 1rem 1rem 0 0;
+  padding: 0 0 1rem;
+  gap: 1rem;
+}
+
+#catalogo header {
+  padding: 2rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  background-color: var(--primary-color);
+}
+#catalogo header h2 {
+  flex: 1;
+  text-align: left;
+  color: var(--complemento);
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+#filtro {
+  background-color: var(--primary-dark);
+  padding: 1rem;
+  border-radius: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+#filtro input[type="radio"] {
+  display: none;
+}
+
+#filtro label {
+  padding: 0.5rem 1.25rem;
+  border-radius: 2rem;
+  background-color: var(--primary-color);
+  border: 0.1rem solid var(--secondary-dark);
+  color: var(--secondary-color);
+  transition: all 240ms ease-in-out;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+
+#filtro input[type="radio"]:checked + label {
+  background-color: var(--secondary-dark);
+  color: var(--primary-color);
+  border: 0.1rem solid var(--primary-color);
+}
+
+#listado {
+  width: 100%;
+  padding: 1rem;
+  gap: 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(calc(1200px / 3), 1fr));
+}
+#listado li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 0 1rem;
+  border-radius: 1rem;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+  position: relative;
+  background-color: var(--primary-color);
+}
+#listado li picture {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  aspect-ratio: 1/1;
+  overflow: hidden;
+  border-radius: 1rem;
+}
+#listado li picture img {
+  object-fit: cover;
+  width: auto;
+}
+
+#listado li > p {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  padding: 0.25rem 0.75rem;
+  background-color: var(--secondary-dark);
+  color: var(--primary-color);
+  font-size: 1rem;
+  text-align: center;
+  border-radius: 1rem;
+}
+
+#listado li dl {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+#listado li dl dt {
+  font-size: 2rem;
+  font-weight: 800;
+  font-family: var(--font-Playfairf), sans-serif;
+}
+
+#listado li form {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 1;
+}
+
+#listado li form button {
+  width: 3rem;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--primary-color);
+}
+#listado li form button:hover {
+  width: 5rem;
+  transition: all 240ms ease-in-out;
+}
+
+#tool {
+  display: none;
+}
+
+@media (max-width: 1280px) {
+  #catalogo header {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+  #tool {
+    display: flex;
+  }
+  #btnFilter {
+    height: 4rem;
+    aspect-ratio: 1/1;
+    padding: 1.25rem;
+    border-radius: 25%;
+    background-color: var(--primary-dark);
+  }
+  #btnFilter:hover {
+    background-color: var(--secondary-dark);
+  }
+  #btnFilter svg {
+    fill: var(--primary-color);
+  }
+  #btnFilter svg:hover {
+    fill: var(--secondary-color);
+  }
+  #filtro {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100dvw;
+    display: flex;
+    flex-direction: column;
+    border-radius: 0;
+    z-index: 4;
+    transform: translateY(100%);
+    transition: all 240ms ease-in-out;
+  }
+  #filtro.active {
+    transform: translateY(0);
+  }
+
+  #filtro label {
+    border-radius: 0;
+    text-align: center;
+  }
+}
+
+@media (max-width: 1024px) {
+  #listado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}

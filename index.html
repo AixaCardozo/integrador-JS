@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velvet Beauty</title>
+    <link rel="stylesheet" href="css/main.css" />
+    <script type="module" src="js/app.js"></script>
+  </head>
+
+  <body>
+    <header>
+      <a href="#"
+        ><img src="assets/logo VB.png" alt="Logo de Velvet Beauty"
+      /></a>
+      <nav class="navbar" id="menu">
+        <a href="#hero">Home</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <form action="#" method="post">
+        <button type="button" id="btnMenu">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+            <path
+              d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z"
+            />
+          </svg>
+        </button>
+        <button type="button" id="btnCarrito">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
+            <path
+              d="M0 24C0 10.7 10.7 0 24 0L69.5 0c22 0 41.5 12.8 50.6 32l411 0c26.3 0 45.5 25 38.6 50.4l-41 152.3c-8.5 31.4-37 53.3-69.5 53.3l-288.5 0 5.4 28.5c2.2 11.3 12.1 19.5 23.6 19.5L488 336c13.3 0 24 10.7 24 24s-10.7 24-24 24l-288.3 0c-34.6 0-64.3-24.6-70.7-58.5L77.4 54.5c-.7-3.8-4-6.5-7.9-6.5L24 48C10.7 48 0 37.3 0 24zM128 464a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zm336-48a48 48 0 1 1 0 96 48 48 0 1 1 0-96z"
+            />
+          </svg>
+        </button>
+      </form>
+      <section id="carrito">
+        <header>
+          <h3>Tus Compras</h3>
+          <form action="">
+            <button id="btnCloseCarrito">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                <path
+                  d="M342.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192 210.7 86.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L146.7 256 41.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192 301.3 297.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.3 256 342.6 150.6z"
+                />
+              </svg>
+            </button>
+            <button id="btnRemoveAll">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                <path
+                  d="M135.2 17.7L128 32 32 32C14.3 32 0 46.3 0 64S14.3 96 32 96l384 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-96 0-7.2-14.3C307.4 6.8 296.3 0 284.2 0L163.8 0c-12.1 0-23.2 6.8-28.6 17.7zM416 128L32 128 53.2 467c1.6 25.3 22.6 45 47.9 45l245.8 0c25.3 0 46.3-19.7 47.9-45L416 128z"
+                />
+              </svg>
+            </button>
+          </form>
+        </header>
+        <ul>
+          <li>
+            <picture>
+              <img src="assets/ojos-1.jpg" alt="Producto de ojos" />
+            </picture>
+            <dl>
+              <dt>Nombre</dt>
+              <dd>$ Precio</dd>
+            </dl>
+            <form action="">
+              <fieldset>
+                <button type="button">-</button>
+                <output>1</output>
+                <button type="button">+</button>
+              </fieldset>
+              <button type="button" role="remove">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                  <path
+                    d="M135.2 17.7L128 32 32 32C14.3 32 0 46.3 0 64S14.3 96 32 96l384 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-96 0-7.2-14.3C307.4 6.8 296.3 0 284.2 0L163.8 0c-12.1 0-23.2 6.8-28.6 17.7zM416 128L32 128 53.2 467c1.6 25.3 22.6 45 47.9 45l245.8 0c25.3 0 46.3-19.7 47.9-45L416 128z"
+                  />
+                </svg>
+              </button>
+            </form>
+          </li>
+        </ul>
+      </section>
+    </header>
+
+    <main id="hero">
+      <article>
+        <h1>Bienvenido a Velvet Beauty</h1>
+        <p>
+          Tu tienda de confianza para productos de belleza y cuidado personal de
+          alta calidad.
+        </p>
+        <a href="#catalogo">Explorar Catálogo</a>
+      </article>
+      <picture>
+        <img src="assets/image-hero.jpg" alt="Imagen de productos de belleza" />
+      </picture>
+    </main>
+
+    <section id="info">
+      <img src="assets/image-info.jpg" alt="Imagen de productos de belleza" />
+      <article>
+        <h2>¿Por qué elegir Velvet Beauty?</h2>
+        <p>
+          En Velvet Beauty, nos apasiona ofrecer productos que realzan tu
+          belleza natural. Nuestra selección incluye marcas reconocidas y
+          productos exclusivos para satisfacer todas tus necesidades de cuidado
+          personal.
+        </p>
+        <ul>
+          <li>compra segura y rápida</li>
+          <li>todos los medios de pago</li>
+          <li>devoluciones y cambios</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="catalogo">
+      <header>
+        <h2>Catálogo de Productos</h2>
+        <form action="#" method="get" id="tool">
+          <button type="button" id="btnFilter">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+              <path
+                d="M0 416c0 17.7 14.3 32 32 32l54.7 0c12.3 28.3 40.5 48 73.3 48s61-19.7 73.3-48L480 448c17.7 0 32-14.3 32-32s-14.3-32-32-32l-246.7 0c-12.3-28.3-40.5-48-73.3-48s-61 19.7-73.3 48L32 384c-17.7 0-32 14.3-32 32zm128 0a32 32 0 1 1 64 0 32 32 0 1 1 -64 0zM320 256a32 32 0 1 1 64 0 32 32 0 1 1 -64 0zm32-80c-32.8 0-61 19.7-73.3 48L32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l246.7 0c12.3 28.3 40.5 48 73.3 48s61-19.7 73.3-48l54.7 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-54.7 0c-12.3-28.3-40.5-48-73.3-48zM192 128a32 32 0 1 1 0-64 32 32 0 1 1 0 64zm73.3-64C253 35.7 224.8 16 192 16s-61 19.7-73.3 48L32 64C14.3 64 0 78.3 0 96s14.3 32 32 32l86.7 0c12.3 28.3 40.5 48 73.3 48s61-19.7 73.3-48L480 128c17.7 0 32-14.3 32-32s-14.3-32-32-32L265.3 64z"
+              />
+            </svg>
+          </button>
+        </form>
+        <form action="#" method="get" id="filtro">
+          <input type="radio" id="all" name="maquillaje" value="all" checked />
+          <label for="all">Todos</label>
+
+          <input
+            type="radio"
+            id="labiales"
+            name="maquillaje"
+            value="labiales"
+          />
+          <label for="labiales">Labiales</label>
+
+          <input type="radio" id="rostro" name="maquillaje" value="rostro" />
+          <label for="rostro">Rostro</label>
+
+          <input type="radio" id="ojos" name="maquillaje" value="ojos" />
+          <label for="ojos">Ojos</label>
+
+          <input
+            type="radio"
+            id="kits-sets"
+            name="maquillaje"
+            value="kits-sets"
+          />
+          <label for="kits-sets">Kits y Sets</label>
+
+          <input
+            type="radio"
+            id="cuidado-de-la-piel"
+            name="maquillaje"
+            value="cuidado-de-la-piel"
+          />
+          <label for="cuidado-de-la-piel">Cuidado de la Piel</label>
+        </form>
+      </header>
+
+      <ul id="listado">
+        <li>
+          <picture>
+            <img src="assets/ojos-1.jpg" alt="Producto de ojos" />
+          </picture>
+          <dl>
+            <dt>Nombre</dt>
+            <dd>Descripción del producto</dd>
+          </dl>
+          <p>ojos</p>
+          <form action="#">
+            <input type="hidden" id="producto" value="1" />
+            <button type="button">
+              <svg
+                height="200px"
+                width="200px"
+                version="1.1"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+                viewBox="0 0 64.00 64.00"
+                xml:space="preserve"
+                fill="#000000"
+                stroke="#000000"
+                stroke-width="0.00064"
+              >
+                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                <g
+                  id="SVGRepo_tracerCarrier"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></g>
+                <g id="SVGRepo_iconCarrier">
+                  <style type="text/css">
+                    .st0 {
+                      fill: #c75c5c;
+                    }
+                    .st1 {
+                      opacity: 0.2;
+                    }
+                    .st2 {
+                      fill: #231f20;
+                    }
+                    .st3 {
+                      fill: #ffffff;
+                    }
+                  </style>
+                  <g id="Layer_1">
+                    <g><circle class="st0" cx="32" cy="32" r="32"></circle></g>
+                    <g class="st1">
+                      <g>
+                        <path
+                          class="st2"
+                          d="M50,31c-0.1-5.5-4.6-10.4-10.1-10.4c-3.2,0-6,1.7-7.9,4.1c-1.9-2.5-4.7-4.1-7.9-4.1c-5.5,0-10,4.9-10.1,10.4 h0c0,0,0,0.1,0,0.1c0,0,0,0,0,0.1c0,0.2,0,0.3,0,0.4c0.5,14.1,17.8,19.8,17.8,19.8S49.4,45.7,50,31.6c0-0.2,0-0.3,0-0.4 C50,31.2,50,31.1,50,31C50,31.1,50,31,50,31L50,31z"
+                        ></path>
+                      </g>
+                    </g>
+                    <g>
+                      <g>
+                        <path
+                          class="st3"
+                          d="M50,29c-0.1-5.5-4.6-10.4-10.1-10.4c-3.2,0-6,1.7-7.9,4.1c-1.9-2.5-4.7-4.1-7.9-4.1c-5.5,0-10,4.9-10.1,10.4 h0c0,0,0,0.1,0,0.1c0,0,0,0,0,0.1c0,0.2,0,0.3,0,0.4c0.5,14.1,17.8,19.8,17.8,19.8S49.4,43.7,50,29.6c0-0.2,0-0.3,0-0.4 C50,29.2,50,29.1,50,29C50,29.1,50,29,50,29L50,29z"
+                        ></path>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Layer_2"></g>
+                </g>
+              </svg>
+            </button>
+          </form>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contacto">
+      <form action="" id="formulario">
+        <fieldset>
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" />
+          <small class="feedback"></small>
+        </fieldset>
+        <fieldset>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" />
+          <small class="feedback"></small>
+        </fieldset>
+        <fieldset>
+          <label for="mensaje">Mensaje</label>
+          <textarea name="mensaje" id="mensaje"></textarea>
+          <small class="feedback"></small>
+        </fieldset>
+        <button type="submit">Enviar</button>
+      </form>
+
+      <article>
+        <h2>Contáctenos</h2>
+        <nav>
+          <a
+            href="http://instagram.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+              <path
+                d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"
+              />
+            </svg>
+          </a>
+          <a href="http://wa.me" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+              <path
+                d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"
+              />
+            </svg>
+          </a>
+          <a
+            href="https://maps.app.goo.gl/zfDfWXs2EeZuFti56"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+              <path
+                d="M215.7 499.2C267 435 384 279.4 384 192C384 86 298 0 192 0S0 86 0 192c0 87.4 117 243 168.3 307.2c12.3 15.3 35.1 15.3 47.4 0zM192 128a64 64 0 1 1 0 128 64 64 0 1 1 0-128z"
+              />
+            </svg>
+          </a>
+        </nav>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2357.978726487426!2d-66.33664599513355!3d-33.3008900386427!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95d439000e174651%3A0xf9a70a118e838d5f!2sZira%20Beauty%20Center!5e0!3m2!1ses-419!2sar!4v1780722050722!5m2!1ses-419!2sar"
+          width="600"
+          height="450"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </article>
+    </section>
+    <footer id="footer">
+      <picture class="img-logo">
+        <img src="assets/logo VB.png" alt="logo" />
+      </picture>
+      <article class="info-web">
+        <p>&copy; 2026 Velvet Beauty. Todos los derechos reservados.</p>
+      </article>
+    </footer>
+  </body>
+</html>

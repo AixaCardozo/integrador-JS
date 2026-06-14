@@ -1,0 +1,154 @@
+#contacto {
+  width: 100%;
+  padding: 50px 10%;
+  background-color: var(--primary-color);
+  display: flex;
+  align-items: stretch;
+  justify-content: stretch;
+  gap: 1rem;
+}
+
+#contacto article {
+  width: 65%;
+  padding: 1rem;
+  background-color: var(--primary-color);
+  box-shadow: 0 0 10px rgba(12, 12, 12, 0.4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  align-self: center;
+  border-radius: 0.25rem;
+}
+
+#contacto article h2 {
+  font-size: 1.5rem;
+}
+
+#contacto iframe {
+  width: 100%;
+  height: 180px;
+  border: 1px solid var(--primary-color);
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(12, 12, 12, 0.4);
+}
+
+#contacto form {
+  width: 35%;
+  padding: 1rem;
+  background-color: var(--primary-color);
+  box-shadow: 0 0 0.5rem rgba(12, 12, 12, 0.4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+#contacto form fieldset {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+#contacto form label {
+  color: var(--secondary-color);
+  font-weight: 600;
+  font-size: 1.15rem;
+}
+
+#contacto form input,
+#contacto form textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--secondary-color);
+  border-radius: 4px;
+  background-color: var(--primary-color);
+  font-size: 15px;
+  transition: 0.3s ease;
+  color: var(--secondary-dark);
+  font-weight: bold;
+}
+
+#contacto form input:focus,
+#contacto form textarea:focus {
+  border-color: var(--primary-color);
+  outline: none;
+}
+
+#contacto form textarea {
+  resize: vertical;
+  min-height: 3rem;
+  max-height: 6rem;
+}
+
+#contacto form button {
+  background-color: var(--primary-dark);
+  color: var(--secondary-color);
+  padding: 0.25rem 1.25rem;
+  border-radius: 2rem;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: 0.3s ease;
+}
+
+#contacto form button:hover {
+  background-color: var(--secondary-dark);
+  color: var(--primary-color);
+}
+
+#contacto nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+#contacto nav a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4rem;
+  aspect-ratio: 1/1;
+  padding: 1rem;
+  border-radius: 50%;
+  background-color: var(--primary-dark);
+  transition: 0.3s ease;
+}
+
+#contacto nav a:hover {
+  background-color: var(--primary-light);
+}
+
+#contacto nav svg {
+  fill: var(--primary-color);
+  transition: fill 0.3s ease;
+}
+#contacto nav a:hover svg {
+  fill: var(--secondary-color);
+}
+.feedback {
+  border-radius: 1rem;
+}
+.feedback.error {
+  padding: 0.25rem 0.75rem;
+  background-color: #b71c1c;
+  color: var(--primary-color);
+}
+.feedback.success {
+  padding: 0.25rem 0.75rem;
+  background-color: #4caf50;
+  color: var(--primary-color);
+}
+@media (max-width: 1280px) {
+  #contacto {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+  #contacto form {
+    width: 70vw;
+  }
+  #contacto article {
+    width: 80vw;
+  }
+}
